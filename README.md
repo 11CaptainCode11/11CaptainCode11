@@ -3,7 +3,8 @@
 ## 👨‍💻 Cybersecurity Projects
 
 - [SOC Home Lab Environment](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
-- [Second Home Lab](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
+- [Simulated Phishing Attack with analysis](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
+- [Third Home Lab](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
 
 ## 📜 Certifications
 
