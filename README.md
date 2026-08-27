@@ -5,7 +5,7 @@
 - [SOC Home Lab Environment](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
 - [Simulated Phishing Attack with analysis](https://github.com/11CaptainCode11/Phishing-Attack.git)
 - [Third Home Lab](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
-- [MasterCard and Deloitte completed projects](https://github.com/11CaptainCode11/Project-Name-Lab/tree/main)
+- [MasterCard and Deloitte completed projects](https://github.com/11CaptainCode11/MasterCard-and-Deloitte-completed-projects.git)
 ## 📜 Certifications
 
 - CompTIA Security+
